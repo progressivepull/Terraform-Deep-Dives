@@ -2,7 +2,7 @@
  * [ 1.1 Learn Terraform for your cloud infrastructure ]( ./LESSON_1/1.1_Learn_Terraform_for_your_cloud_infrastructure/1.1_Learn_Terraform_for_your_cloud_infrastructure.md )
  * [ 1.2 What you need ]( ./LESSON_1/1.2_What_you_need/1.2_What_you_need.md )
  # 2. First Steps with Terraform
- * [ 2.1 What is Terraform? ]( ./LESSON_2/2.1_What_is_Terraform?/2.1_What_is_Terraform?.md )
+ * [ 2.1 What is Terraform? ]( ./LESSON_2/2.1_What_is_Terraform/2.1_What_is_Terraform.md )
  * [ 2.2 Your Terraform code repo ]( ./LESSON_2/2.2_Your_Terraform_code_repo/2.2_Your_Terraform_code_repo.md )
  * [ 2.3 Setting up AWS for Terraform ]( ./LESSON_2/2.3_Setting_up_AWS_for_Terraform/2.3_Setting_up_AWS_for_Terraform.md )
  * [ 2.4 Terraform Cloud ]( ./LESSON_2/2.4_Terraform_Cloud/2.4_Terraform_Cloud.md )
