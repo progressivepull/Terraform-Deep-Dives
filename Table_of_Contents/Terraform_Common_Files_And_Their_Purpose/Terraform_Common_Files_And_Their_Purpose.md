@@ -30,7 +30,7 @@ This guide describes common Terraform files, a recommended project layout, AWS e
 
 ## 2. Recommended Terraform Project Structure
 
-<img src="Terraform_Common_Files_And_Their_Purpose_media/media/image1.png" style="width:6.5in;height:4.0in" />
+<img src="Terraform_Common_Files_And_Their_Purpose_media/media/image1.png" style="width:6.5in;height:5.0in" />
 
 This is an example layout, not a required structure. Each environment directory acts as a separate root module when Terraform is run from that directory. In practice, environment root modules need appropriate provider and module configuration as well.
 
@@ -179,7 +179,7 @@ data "aws_vpc" "default" {
 
 ## 4. Terraform Execution Workflow
 
-<img src="Terraform_Common_Files_And_Their_Purpose_media/media/image1.png" style="width:5.0in;height:6.0in" />
+<img src="Terraform_Common_Files_And_Their_Purpose_media/media/image1.png" style="width:7.0in;height:6.0in" />
 
 **Important:** `terraform plan` previews changes without applying them. `terraform apply` can create, modify, or delete infrastructure, so review the proposed changes before approval.
 
